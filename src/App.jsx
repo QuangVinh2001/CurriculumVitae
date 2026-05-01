@@ -15,7 +15,7 @@ export default function App() {
   const skillRef = useRef(null);
   const timelineRef = useRef(null);
 
-  const avatarUrl = "/avatar.png";
+  const avatarUrl = "/src/avatar.png";
 
   // ================= SKILLS =================
   const skills = [
