@@ -15,7 +15,7 @@ export default function App() {
   const skillRef = useRef(null);
   const timelineRef = useRef(null);
 
-  const avatarUrl = "/src/avatar.png";
+  const avatarUrl = "https://res.cloudinary.com/djxnqjlvk/image/upload/f_auto,q_auto/avatar_ng0eom";
 
   // ================= SKILLS =================
   const skills = [
